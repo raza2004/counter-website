@@ -1,0 +1,1602 @@
+{
+	"total": 194,
+	"categories": [
+		{
+			"slug": "beauty",
+			"name": "Beauty",
+			"count": 5,
+			"minPrice": 7.96,
+			"thumbnail": "/photos/beauty-powder-canister.webp",
+			"picks": [
+				{
+					"title": "Powder Canister",
+					"slug": "powder-canister-3",
+					"brand": "Velvet Touch",
+					"price": 14.99,
+					"discount": 10,
+					"finalPrice": 13.51,
+					"rating": 4.6,
+					"thumbnail": "/photos/beauty-powder-canister.webp",
+					"category": "beauty"
+				},
+				{
+					"title": "Red Lipstick",
+					"slug": "red-lipstick-4",
+					"brand": "Chic Cosmetics",
+					"price": 12.99,
+					"discount": 12,
+					"finalPrice": 11.41,
+					"rating": 4.4,
+					"thumbnail": "/photos/beauty-red-lipstick.webp",
+					"category": "beauty"
+				},
+				{
+					"title": "Red Nail Polish",
+					"slug": "red-nail-polish-5",
+					"brand": "Nail Couture",
+					"price": 8.99,
+					"discount": 11,
+					"finalPrice": 7.96,
+					"rating": 4.3,
+					"thumbnail": "/photos/beauty-red-nail-polish.webp",
+					"category": "beauty"
+				},
+				{
+					"title": "Eyeshadow Palette with Mirror",
+					"slug": "eyeshadow-palette-with-mirror-2",
+					"brand": "Glamour Beauty",
+					"price": 19.99,
+					"discount": 18,
+					"finalPrice": 16.35,
+					"rating": 2.9,
+					"thumbnail": "/photos/beauty-eyeshadow-palette-with-mirror.webp",
+					"category": "beauty"
+				}
+			]
+		},
+		{
+			"slug": "fragrances",
+			"name": "Fragrances",
+			"count": 5,
+			"minPrice": 49.05,
+			"thumbnail": "/photos/fragrances-calvin-klein-ck-one.webp",
+			"picks": [
+				{
+					"title": "Calvin Klein CK One",
+					"slug": "calvin-klein-ck-one-6",
+					"brand": "Calvin Klein",
+					"price": 49.99,
+					"discount": 2,
+					"finalPrice": 49.05,
+					"rating": 4.4,
+					"thumbnail": "/photos/fragrances-calvin-klein-ck-one.webp",
+					"category": "fragrances"
+				},
+				{
+					"title": "Chanel Coco Noir Eau De",
+					"slug": "chanel-coco-noir-eau-de-7",
+					"brand": "Chanel",
+					"price": 129.99,
+					"discount": 17,
+					"finalPrice": 108.53,
+					"rating": 4.3,
+					"thumbnail": "/photos/fragrances-chanel-coco-noir-eau-de.webp",
+					"category": "fragrances"
+				},
+				{
+					"title": "Dolce Shine Eau de",
+					"slug": "dolce-shine-eau-de-9",
+					"brand": "Dolce & Gabbana",
+					"price": 69.99,
+					"discount": 1,
+					"finalPrice": 69.56,
+					"rating": 4,
+					"thumbnail": "/photos/fragrances-dolce-shine-eau-de.webp",
+					"category": "fragrances"
+				},
+				{
+					"title": "Dior J'adore",
+					"slug": "dior-jadore-8",
+					"brand": "Dior",
+					"price": 89.99,
+					"discount": 15,
+					"finalPrice": 76.74,
+					"rating": 3.8,
+					"thumbnail": "/photos/fragrances-dior-j-adore.webp",
+					"category": "fragrances"
+				}
+			]
+		},
+		{
+			"slug": "furniture",
+			"name": "Furniture",
+			"count": 5,
+			"minPrice": 242.72,
+			"thumbnail": "/photos/furniture-knoll-saarinen-executive-conference-chair.webp",
+			"picks": [
+				{
+					"title": "Knoll Saarinen Executive Conference Chair",
+					"slug": "knoll-saarinen-executive-conference-chair-14",
+					"brand": "Knoll",
+					"price": 499.99,
+					"discount": 2,
+					"finalPrice": 489.94,
+					"rating": 4.9,
+					"thumbnail": "/photos/furniture-knoll-saarinen-executive-conference-chair.webp",
+					"category": "furniture"
+				},
+				{
+					"title": "Annibale Colombo Bed",
+					"slug": "annibale-colombo-bed-11",
+					"brand": "Annibale Colombo",
+					"price": 1899.99,
+					"discount": 9,
+					"finalPrice": 1737.16,
+					"rating": 4.8,
+					"thumbnail": "/photos/furniture-annibale-colombo-bed.webp",
+					"category": "furniture"
+				},
+				{
+					"title": "Annibale Colombo Sofa",
+					"slug": "annibale-colombo-sofa-12",
+					"brand": "Annibale Colombo",
+					"price": 2499.99,
+					"discount": 14,
+					"finalPrice": 2139.99,
+					"rating": 3.9,
+					"thumbnail": "/photos/furniture-annibale-colombo-sofa.webp",
+					"category": "furniture"
+				},
+				{
+					"title": "Wooden Bathroom Sink With Mirror",
+					"slug": "wooden-bathroom-sink-with-mirror-15",
+					"brand": "Bath Trends",
+					"price": 799.99,
+					"discount": 9,
+					"finalPrice": 729.59,
+					"rating": 3.6,
+					"thumbnail": "/photos/furniture-wooden-bathroom-sink-with-mirror.webp",
+					"category": "furniture"
+				}
+			]
+		},
+		{
+			"slug": "groceries",
+			"name": "Groceries",
+			"count": 27,
+			"minPrice": 0.71,
+			"thumbnail": "/photos/groceries-water.webp",
+			"picks": [
+				{
+					"title": "Water",
+					"slug": "water-42",
+					"brand": "",
+					"price": 0.99,
+					"discount": 15,
+					"finalPrice": 0.84,
+					"rating": 5,
+					"thumbnail": "/photos/groceries-water.webp",
+					"category": "groceries"
+				},
+				{
+					"title": "Mulberry",
+					"slug": "mulberry-33",
+					"brand": "",
+					"price": 4.99,
+					"discount": 13,
+					"finalPrice": 4.35,
+					"rating": 5,
+					"thumbnail": "/photos/groceries-mulberry.webp",
+					"category": "groceries"
+				},
+				{
+					"title": "Kiwi",
+					"slug": "kiwi-30",
+					"brand": "",
+					"price": 2.49,
+					"discount": 15,
+					"finalPrice": 2.11,
+					"rating": 4.9,
+					"thumbnail": "/photos/groceries-kiwi.webp",
+					"category": "groceries"
+				},
+				{
+					"title": "Nescafe Coffee",
+					"slug": "nescafe-coffee-34",
+					"brand": "",
+					"price": 7.99,
+					"discount": 2,
+					"finalPrice": 7.86,
+					"rating": 4.8,
+					"thumbnail": "/photos/groceries-nescafe-coffee.webp",
+					"category": "groceries"
+				}
+			]
+		},
+		{
+			"slug": "home-decoration",
+			"name": "Home Decoration",
+			"count": 5,
+			"minPrice": 13.96,
+			"thumbnail": "/photos/home-decoration-house-showpiece-plant.webp",
+			"picks": [
+				{
+					"title": "House Showpiece Plant",
+					"slug": "house-showpiece-plant-45",
+					"brand": "",
+					"price": 39.99,
+					"discount": 7,
+					"finalPrice": 37.01,
+					"rating": 4.7,
+					"thumbnail": "/photos/home-decoration-house-showpiece-plant.webp",
+					"category": "home-decoration"
+				},
+				{
+					"title": "Family Tree Photo Frame",
+					"slug": "family-tree-photo-frame-44",
+					"brand": "",
+					"price": 29.99,
+					"discount": 15,
+					"finalPrice": 25.53,
+					"rating": 4.5,
+					"thumbnail": "/photos/home-decoration-family-tree-photo-frame.webp",
+					"category": "home-decoration"
+				},
+				{
+					"title": "Table Lamp",
+					"slug": "table-lamp-47",
+					"brand": "",
+					"price": 49.99,
+					"discount": 7,
+					"finalPrice": 46.45,
+					"rating": 3.6,
+					"thumbnail": "/photos/home-decoration-table-lamp.webp",
+					"category": "home-decoration"
+				},
+				{
+					"title": "Decoration Swing",
+					"slug": "decoration-swing-43",
+					"brand": "",
+					"price": 59.99,
+					"discount": 10,
+					"finalPrice": 53.75,
+					"rating": 3.2,
+					"thumbnail": "/photos/home-decoration-decoration-swing.webp",
+					"category": "home-decoration"
+				}
+			]
+		},
+		{
+			"slug": "kitchen-accessories",
+			"name": "Kitchen Accessories",
+			"count": 30,
+			"minPrice": 3.67,
+			"thumbnail": "/photos/kitchen-accessories-lunch-box.webp",
+			"picks": [
+				{
+					"title": "Lunch Box",
+					"slug": "lunch-box-65",
+					"brand": "",
+					"price": 12.99,
+					"discount": 10,
+					"finalPrice": 11.65,
+					"rating": 4.9,
+					"thumbnail": "/photos/kitchen-accessories-lunch-box.webp",
+					"category": "kitchen-accessories"
+				},
+				{
+					"title": "Spice Rack",
+					"slug": "spice-rack-73",
+					"brand": "",
+					"price": 19.99,
+					"discount": 12,
+					"finalPrice": 17.57,
+					"rating": 4.9,
+					"thumbnail": "/photos/kitchen-accessories-spice-rack.webp",
+					"category": "kitchen-accessories"
+				},
+				{
+					"title": "Microwave Oven",
+					"slug": "microwave-oven-66",
+					"brand": "",
+					"price": 89.99,
+					"discount": 12,
+					"finalPrice": 79.07,
+					"rating": 4.8,
+					"thumbnail": "/photos/kitchen-accessories-microwave-oven.webp",
+					"category": "kitchen-accessories"
+				},
+				{
+					"title": "Ice Cube Tray",
+					"slug": "ice-cube-tray-62",
+					"brand": "",
+					"price": 5.99,
+					"discount": 1,
+					"finalPrice": 5.95,
+					"rating": 4.7,
+					"thumbnail": "/photos/kitchen-accessories-ice-cube-tray.webp",
+					"category": "kitchen-accessories"
+				}
+			]
+		},
+		{
+			"slug": "laptops",
+			"name": "Laptops",
+			"count": 5,
+			"minPrice": 1027.94,
+			"thumbnail": "/photos/laptops-huawei-matebook-x-pro.webp",
+			"picks": [
+				{
+					"title": "Huawei Matebook X Pro",
+					"slug": "huawei-matebook-x-pro-80",
+					"brand": "Huawei",
+					"price": 1399.99,
+					"discount": 9,
+					"finalPrice": 1268.67,
+					"rating": 5,
+					"thumbnail": "/photos/laptops-huawei-matebook-x-pro.webp",
+					"category": "laptops"
+				},
+				{
+					"title": "Asus Zenbook Pro Dual Screen Laptop",
+					"slug": "asus-zenbook-pro-dual-screen-laptop-79",
+					"brand": "Asus",
+					"price": 1799.99,
+					"discount": 11,
+					"finalPrice": 1599.47,
+					"rating": 4,
+					"thumbnail": "/photos/laptops-asus-zenbook-pro-dual-screen-laptop.webp",
+					"category": "laptops"
+				},
+				{
+					"title": "Apple MacBook Pro 14 Inch Space Grey",
+					"slug": "apple-macbook-pro-14-inch-space-grey-78",
+					"brand": "Apple",
+					"price": 1999.99,
+					"discount": 5,
+					"finalPrice": 1906.19,
+					"rating": 3.7,
+					"thumbnail": "/photos/laptops-apple-macbook-pro-14-inch-space-grey.webp",
+					"category": "laptops"
+				},
+				{
+					"title": "Lenovo Yoga 920",
+					"slug": "lenovo-yoga-920-81",
+					"brand": "Lenovo",
+					"price": 1099.99,
+					"discount": 7,
+					"finalPrice": 1027.94,
+					"rating": 2.9,
+					"thumbnail": "/photos/laptops-lenovo-yoga-920.webp",
+					"category": "laptops"
+				}
+			]
+		},
+		{
+			"slug": "mens-shirts",
+			"name": "Men's Shirts",
+			"count": 5,
+			"minPrice": 18.62,
+			"thumbnail": "/photos/mens-shirts-blue---black-check-shirt.webp",
+			"picks": [
+				{
+					"title": "Blue & Black Check Shirt",
+					"slug": "blue-black-check-shirt-83",
+					"brand": "Fashion Trends",
+					"price": 29.99,
+					"discount": 15,
+					"finalPrice": 25.39,
+					"rating": 3.6,
+					"thumbnail": "/photos/mens-shirts-blue---black-check-shirt.webp",
+					"category": "mens-shirts"
+				},
+				{
+					"title": "Man Plaid Shirt",
+					"slug": "man-plaid-shirt-85",
+					"brand": "Classic Wear",
+					"price": 34.99,
+					"discount": 20,
+					"finalPrice": 28.17,
+					"rating": 3.5,
+					"thumbnail": "/photos/mens-shirts-man-plaid-shirt.webp",
+					"category": "mens-shirts"
+				},
+				{
+					"title": "Gigabyte Aorus Men Tshirt",
+					"slug": "gigabyte-aorus-men-tshirt-84",
+					"brand": "Gigabyte",
+					"price": 24.99,
+					"discount": 1,
+					"finalPrice": 24.76,
+					"rating": 3.2,
+					"thumbnail": "/photos/mens-shirts-gigabyte-aorus-men-tshirt.webp",
+					"category": "mens-shirts"
+				},
+				{
+					"title": "Man Short Sleeve Shirt",
+					"slug": "man-short-sleeve-shirt-86",
+					"brand": "Casual Comfort",
+					"price": 19.99,
+					"discount": 7,
+					"finalPrice": 18.62,
+					"rating": 2.9,
+					"thumbnail": "/photos/mens-shirts-man-short-sleeve-shirt.webp",
+					"category": "mens-shirts"
+				}
+			]
+		},
+		{
+			"slug": "mens-shoes",
+			"name": "Men's Shoes",
+			"count": 5,
+			"minPrice": 65.56,
+			"thumbnail": "/photos/mens-shoes-puma-future-rider-trainers.webp",
+			"picks": [
+				{
+					"title": "Puma Future Rider Trainers",
+					"slug": "puma-future-rider-trainers-90",
+					"brand": "Puma",
+					"price": 89.99,
+					"discount": 4,
+					"finalPrice": 86.21,
+					"rating": 4.9,
+					"thumbnail": "/photos/mens-shoes-puma-future-rider-trainers.webp",
+					"category": "mens-shoes"
+				},
+				{
+					"title": "Nike Air Jordan 1 Red And Black",
+					"slug": "nike-air-jordan-1-red-and-black-88",
+					"brand": "Nike",
+					"price": 149.99,
+					"discount": 4,
+					"finalPrice": 143.81,
+					"rating": 4.8,
+					"thumbnail": "/photos/mens-shoes-nike-air-jordan-1-red-and-black.webp",
+					"category": "mens-shoes"
+				},
+				{
+					"title": "Sports Sneakers Off White & Red",
+					"slug": "sports-sneakers-off-white-red-91",
+					"brand": "Off White",
+					"price": 119.99,
+					"discount": 5,
+					"finalPrice": 114.03,
+					"rating": 4.8,
+					"thumbnail": "/photos/mens-shoes-sports-sneakers-off-white---red.webp",
+					"category": "mens-shoes"
+				},
+				{
+					"title": "Sports Sneakers Off White Red",
+					"slug": "sports-sneakers-off-white-red-92",
+					"brand": "Off White",
+					"price": 109.99,
+					"discount": 0,
+					"finalPrice": 109.95,
+					"rating": 4.7,
+					"thumbnail": "/photos/mens-shoes-sports-sneakers-off-white-red.webp",
+					"category": "mens-shoes"
+				}
+			]
+		},
+		{
+			"slug": "mens-watches",
+			"name": "Men's Watches",
+			"count": 6,
+			"minPrice": 84.6,
+			"thumbnail": "/photos/mens-watches-rolex-cellini-date-black-dial.webp",
+			"picks": [
+				{
+					"title": "Rolex Cellini Date Black Dial",
+					"slug": "rolex-cellini-date-black-dial-95",
+					"brand": "Rolex",
+					"price": 8999.99,
+					"discount": 9,
+					"finalPrice": 8200.79,
+					"rating": 5,
+					"thumbnail": "/photos/mens-watches-rolex-cellini-date-black-dial.webp",
+					"category": "mens-watches"
+				},
+				{
+					"title": "Brown Leather Belt Watch",
+					"slug": "brown-leather-belt-watch-93",
+					"brand": "Fashion Timepieces",
+					"price": 89.99,
+					"discount": 6,
+					"finalPrice": 84.6,
+					"rating": 4.2,
+					"thumbnail": "/photos/mens-watches-brown-leather-belt-watch.webp",
+					"category": "mens-watches"
+				},
+				{
+					"title": "Longines Master Collection",
+					"slug": "longines-master-collection-94",
+					"brand": "Longines",
+					"price": 1499.99,
+					"discount": 17,
+					"finalPrice": 1241.39,
+					"rating": 3.9,
+					"thumbnail": "/photos/mens-watches-longines-master-collection.webp",
+					"category": "mens-watches"
+				},
+				{
+					"title": "Rolex Datejust",
+					"slug": "rolex-datejust-97",
+					"brand": "Rolex",
+					"price": 10999.99,
+					"discount": 4,
+					"finalPrice": 10589.69,
+					"rating": 3.7,
+					"thumbnail": "/photos/mens-watches-rolex-datejust.webp",
+					"category": "mens-watches"
+				}
+			]
+		},
+		{
+			"slug": "mobile-accessories",
+			"name": "Mobile Accessories",
+			"count": 14,
+			"minPrice": 10.51,
+			"thumbnail": "/photos/mobile-accessories-amazon-echo-plus.webp",
+			"picks": [
+				{
+					"title": "Amazon Echo Plus",
+					"slug": "amazon-echo-plus-99",
+					"brand": "Amazon",
+					"price": 99.99,
+					"discount": 12,
+					"finalPrice": 87.92,
+					"rating": 5,
+					"thumbnail": "/photos/mobile-accessories-amazon-echo-plus.webp",
+					"category": "mobile-accessories"
+				},
+				{
+					"title": "Apple HomePod Mini Cosmic Grey",
+					"slug": "apple-homepod-mini-cosmic-grey-103",
+					"brand": "Apple",
+					"price": 99.99,
+					"discount": 18,
+					"finalPrice": 81.89,
+					"rating": 4.6,
+					"thumbnail": "/photos/mobile-accessories-apple-homepod-mini-cosmic-grey.webp",
+					"category": "mobile-accessories"
+				},
+				{
+					"title": "Monopod",
+					"slug": "monopod-109",
+					"brand": "TechGear",
+					"price": 19.99,
+					"discount": 9,
+					"finalPrice": 18.27,
+					"rating": 4.4,
+					"thumbnail": "/photos/mobile-accessories-monopod.webp",
+					"category": "mobile-accessories"
+				},
+				{
+					"title": "Beats Flex Wireless Earphones",
+					"slug": "beats-flex-wireless-earphones-107",
+					"brand": "Beats",
+					"price": 49.99,
+					"discount": 6,
+					"finalPrice": 47.13,
+					"rating": 4.2,
+					"thumbnail": "/photos/mobile-accessories-beats-flex-wireless-earphones.webp",
+					"category": "mobile-accessories"
+				}
+			]
+		},
+		{
+			"slug": "motorcycle",
+			"name": "Motorcycle",
+			"count": 5,
+			"minPrice": 2811.89,
+			"thumbnail": "/photos/motorcycle-generic-motorcycle.webp",
+			"picks": [
+				{
+					"title": "Generic Motorcycle",
+					"slug": "generic-motorcycle-113",
+					"brand": "Generic Motors",
+					"price": 3999.99,
+					"discount": 12,
+					"finalPrice": 3515.99,
+					"rating": 4.9,
+					"thumbnail": "/photos/motorcycle-generic-motorcycle.webp",
+					"category": "motorcycle"
+				},
+				{
+					"title": "Kawasaki Z800",
+					"slug": "kawasaki-z800-114",
+					"brand": "Kawasaki",
+					"price": 8999.99,
+					"discount": 10,
+					"finalPrice": 8120.69,
+					"rating": 4,
+					"thumbnail": "/photos/motorcycle-kawasaki-z800.webp",
+					"category": "motorcycle"
+				},
+				{
+					"title": "Sportbike Motorcycle",
+					"slug": "sportbike-motorcycle-117",
+					"brand": "SpeedMaster",
+					"price": 7499.99,
+					"discount": 12,
+					"finalPrice": 6631.49,
+					"rating": 3.9,
+					"thumbnail": "/photos/motorcycle-sportbike-motorcycle.webp",
+					"category": "motorcycle"
+				},
+				{
+					"title": "MotoGP CI.H1",
+					"slug": "motogp-cih1-115",
+					"brand": "MotoGP",
+					"price": 14999.99,
+					"discount": 7,
+					"finalPrice": 13961.99,
+					"rating": 3,
+					"thumbnail": "/photos/motorcycle-motogp-ci.h1.webp",
+					"category": "motorcycle"
+				}
+			]
+		},
+		{
+			"slug": "skin-care",
+			"name": "Skin Care",
+			"count": 3,
+			"minPrice": 7.33,
+			"thumbnail": "/photos/skin-care-olay-ultra-moisture-shea-butter-body-wash.webp",
+			"picks": [
+				{
+					"title": "Olay Ultra Moisture Shea Butter Body Wash",
+					"slug": "olay-ultra-moisture-shea-butter-body-wash-119",
+					"brand": "Olay",
+					"price": 12.99,
+					"discount": 16,
+					"finalPrice": 10.86,
+					"rating": 4.5,
+					"thumbnail": "/photos/skin-care-olay-ultra-moisture-shea-butter-body-wash.webp",
+					"category": "skin-care"
+				},
+				{
+					"title": "Attitude Super Leaves Hand Soap",
+					"slug": "attitude-super-leaves-hand-soap-118",
+					"brand": "Attitude",
+					"price": 8.99,
+					"discount": 18,
+					"finalPrice": 7.33,
+					"rating": 3.2,
+					"thumbnail": "/photos/skin-care-attitude-super-leaves-hand-soap.webp",
+					"category": "skin-care"
+				},
+				{
+					"title": "Vaseline Men Body and Face Lotion",
+					"slug": "vaseline-men-body-and-face-lotion-120",
+					"brand": "Vaseline",
+					"price": 9.99,
+					"discount": 13,
+					"finalPrice": 8.65,
+					"rating": 3.2,
+					"thumbnail": "/photos/skin-care-vaseline-men-body-and-face-lotion.webp",
+					"category": "skin-care"
+				}
+			]
+		},
+		{
+			"slug": "smartphones",
+			"name": "Smartphones",
+			"count": 16,
+			"minPrice": 127.04,
+			"thumbnail": "/photos/smartphones-realme-xt.webp",
+			"picks": [
+				{
+					"title": "Realme XT",
+					"slug": "realme-xt-130",
+					"brand": "Realme",
+					"price": 349.99,
+					"discount": 12,
+					"finalPrice": 309.71,
+					"rating": 4.6,
+					"thumbnail": "/photos/smartphones-realme-xt.webp",
+					"category": "smartphones"
+				},
+				{
+					"title": "Samsung Galaxy S8",
+					"slug": "samsung-galaxy-s8-132",
+					"brand": "Samsung",
+					"price": 499.99,
+					"discount": 19,
+					"finalPrice": 402.74,
+					"rating": 4.4,
+					"thumbnail": "/photos/smartphones-samsung-galaxy-s8.webp",
+					"category": "smartphones"
+				},
+				{
+					"title": "Vivo X21",
+					"slug": "vivo-x21-136",
+					"brand": "Vivo",
+					"price": 499.99,
+					"discount": 17,
+					"finalPrice": 412.94,
+					"rating": 4.3,
+					"thumbnail": "/photos/smartphones-vivo-x21.webp",
+					"category": "smartphones"
+				},
+				{
+					"title": "Oppo K1",
+					"slug": "oppo-k1-127",
+					"brand": "Oppo",
+					"price": 299.99,
+					"discount": 18,
+					"finalPrice": 245.12,
+					"rating": 4.3,
+					"thumbnail": "/photos/smartphones-oppo-k1.webp",
+					"category": "smartphones"
+				}
+			]
+		},
+		{
+			"slug": "sports-accessories",
+			"name": "Sports Accessories",
+			"count": 17,
+			"minPrice": 5.81,
+			"thumbnail": "/photos/sports-accessories-american-football.webp",
+			"picks": [
+				{
+					"title": "American Football",
+					"slug": "american-football-137",
+					"brand": "",
+					"price": 19.99,
+					"discount": 5,
+					"finalPrice": 19,
+					"rating": 4.9,
+					"thumbnail": "/photos/sports-accessories-american-football.webp",
+					"category": "sports-accessories"
+				},
+				{
+					"title": "Cricket Wicket",
+					"slug": "cricket-wicket-145",
+					"brand": "",
+					"price": 29.99,
+					"discount": 17,
+					"finalPrice": 24.91,
+					"rating": 4.7,
+					"thumbnail": "/photos/sports-accessories-cricket-wicket.webp",
+					"category": "sports-accessories"
+				},
+				{
+					"title": "Cricket Helmet",
+					"slug": "cricket-helmet-144",
+					"brand": "",
+					"price": 44.99,
+					"discount": 10,
+					"finalPrice": 40.65,
+					"rating": 4.7,
+					"thumbnail": "/photos/sports-accessories-cricket-helmet.webp",
+					"category": "sports-accessories"
+				},
+				{
+					"title": "Basketball",
+					"slug": "basketball-140",
+					"brand": "",
+					"price": 14.99,
+					"discount": 7,
+					"finalPrice": 13.87,
+					"rating": 4.7,
+					"thumbnail": "/photos/sports-accessories-basketball.webp",
+					"category": "sports-accessories"
+				}
+			]
+		},
+		{
+			"slug": "sunglasses",
+			"name": "Sunglasses",
+			"count": 5,
+			"minPrice": 17.75,
+			"thumbnail": "/photos/sunglasses-green-and-black-glasses.webp",
+			"picks": [
+				{
+					"title": "Green and Black Glasses",
+					"slug": "green-and-black-glasses-156",
+					"brand": "Fashion Shades",
+					"price": 34.99,
+					"discount": 1,
+					"finalPrice": 34.64,
+					"rating": 4.6,
+					"thumbnail": "/photos/sunglasses-green-and-black-glasses.webp",
+					"category": "sunglasses"
+				},
+				{
+					"title": "Black Sun Glasses",
+					"slug": "black-sun-glasses-154",
+					"brand": "Fashion Shades",
+					"price": 29.99,
+					"discount": 5,
+					"finalPrice": 28.51,
+					"rating": 4.4,
+					"thumbnail": "/photos/sunglasses-black-sun-glasses.webp",
+					"category": "sunglasses"
+				},
+				{
+					"title": "Classic Sun Glasses",
+					"slug": "classic-sun-glasses-155",
+					"brand": "Fashion Shades",
+					"price": 24.99,
+					"discount": 5,
+					"finalPrice": 23.76,
+					"rating": 3.9,
+					"thumbnail": "/photos/sunglasses-classic-sun-glasses.webp",
+					"category": "sunglasses"
+				},
+				{
+					"title": "Sunglasses",
+					"slug": "sunglasses-158",
+					"brand": "Fashion Shades",
+					"price": 22.99,
+					"discount": 2,
+					"finalPrice": 22.64,
+					"rating": 3,
+					"thumbnail": "/photos/sunglasses-sunglasses.webp",
+					"category": "sunglasses"
+				}
+			]
+		},
+		{
+			"slug": "tablets",
+			"name": "Tablets",
+			"count": 3,
+			"minPrice": 286.29,
+			"thumbnail": "/photos/tablets-samsung-galaxy-tab-s8-plus-grey.webp",
+			"picks": [
+				{
+					"title": "Samsung Galaxy Tab S8 Plus Grey",
+					"slug": "samsung-galaxy-tab-s8-plus-grey-160",
+					"brand": "Samsung",
+					"price": 599.99,
+					"discount": 13,
+					"finalPrice": 520.13,
+					"rating": 4.7,
+					"thumbnail": "/photos/tablets-samsung-galaxy-tab-s8-plus-grey.webp",
+					"category": "tablets"
+				},
+				{
+					"title": "Samsung Galaxy Tab White",
+					"slug": "samsung-galaxy-tab-white-161",
+					"brand": "Samsung",
+					"price": 349.99,
+					"discount": 18,
+					"finalPrice": 286.29,
+					"rating": 3.7,
+					"thumbnail": "/photos/tablets-samsung-galaxy-tab-white.webp",
+					"category": "tablets"
+				},
+				{
+					"title": "iPad Mini 2021 Starlight",
+					"slug": "ipad-mini-2021-starlight-159",
+					"brand": "Apple",
+					"price": 499.99,
+					"discount": 4,
+					"finalPrice": 481.79,
+					"rating": 3.2,
+					"thumbnail": "/photos/tablets-ipad-mini-2021-starlight.webp",
+					"category": "tablets"
+				}
+			]
+		},
+		{
+			"slug": "tops",
+			"name": "Tops",
+			"count": 5,
+			"minPrice": 16.15,
+			"thumbnail": "/photos/tops-girl-summer-dress.webp",
+			"picks": [
+				{
+					"title": "Girl Summer Dress",
+					"slug": "girl-summer-dress-163",
+					"brand": "",
+					"price": 19.99,
+					"discount": 19,
+					"finalPrice": 16.15,
+					"rating": 4.8,
+					"thumbnail": "/photos/tops-girl-summer-dress.webp",
+					"category": "tops"
+				},
+				{
+					"title": "Blue Frock",
+					"slug": "blue-frock-162",
+					"brand": "",
+					"price": 29.99,
+					"discount": 12,
+					"finalPrice": 26.35,
+					"rating": 4.2,
+					"thumbnail": "/photos/tops-blue-frock.webp",
+					"category": "tops"
+				},
+				{
+					"title": "Tartan Dress",
+					"slug": "tartan-dress-166",
+					"brand": "",
+					"price": 39.99,
+					"discount": 13,
+					"finalPrice": 34.81,
+					"rating": 4.1,
+					"thumbnail": "/photos/tops-tartan-dress.webp",
+					"category": "tops"
+				},
+				{
+					"title": "Short Frock",
+					"slug": "short-frock-165",
+					"brand": "",
+					"price": 24.99,
+					"discount": 13,
+					"finalPrice": 21.63,
+					"rating": 3.2,
+					"thumbnail": "/photos/tops-short-frock.webp",
+					"category": "tops"
+				}
+			]
+		},
+		{
+			"slug": "vehicle",
+			"name": "Vehicle",
+			"count": 5,
+			"minPrice": 24342.49,
+			"thumbnail": "/photos/vehicle-durango-sxt-rwd.webp",
+			"picks": [
+				{
+					"title": "Durango SXT RWD",
+					"slug": "durango-sxt-rwd-170",
+					"brand": "Dodge",
+					"price": 36999.99,
+					"discount": 16,
+					"finalPrice": 30917.19,
+					"rating": 4.1,
+					"thumbnail": "/photos/vehicle-durango-sxt-rwd.webp",
+					"category": "vehicle"
+				},
+				{
+					"title": "300 Touring",
+					"slug": "300-touring-167",
+					"brand": "Chrysler",
+					"price": 28999.99,
+					"discount": 4,
+					"finalPrice": 27845.79,
+					"rating": 4.1,
+					"thumbnail": "/photos/vehicle-300-touring.webp",
+					"category": "vehicle"
+				},
+				{
+					"title": "Pacifica Touring",
+					"slug": "pacifica-touring-171",
+					"brand": "Chrysler",
+					"price": 31999.99,
+					"discount": 15,
+					"finalPrice": 27276.79,
+					"rating": 3.6,
+					"thumbnail": "/photos/vehicle-pacifica-touring.webp",
+					"category": "vehicle"
+				},
+				{
+					"title": "Dodge Hornet GT Plus",
+					"slug": "dodge-hornet-gt-plus-169",
+					"brand": "Dodge",
+					"price": 24999.99,
+					"discount": 3,
+					"finalPrice": 24342.49,
+					"rating": 2.7,
+					"thumbnail": "/photos/vehicle-dodge-hornet-gt-plus.webp",
+					"category": "vehicle"
+				}
+			]
+		},
+		{
+			"slug": "womens-bags",
+			"name": "Women's Bags",
+			"count": 5,
+			"minPrice": 33.91,
+			"thumbnail": "/photos/womens-bags-heshe-women-s-leather-bag.webp",
+			"picks": [
+				{
+					"title": "Heshe Women's Leather Bag",
+					"slug": "heshe-womens-leather-bag-173",
+					"brand": "Heshe",
+					"price": 129.99,
+					"discount": 4,
+					"finalPrice": 124.96,
+					"rating": 4.9,
+					"thumbnail": "/photos/womens-bags-heshe-women-s-leather-bag.webp",
+					"category": "womens-bags"
+				},
+				{
+					"title": "White Faux Leather Backpack",
+					"slug": "white-faux-leather-backpack-175",
+					"brand": "Urban Chic",
+					"price": 39.99,
+					"discount": 15,
+					"finalPrice": 33.91,
+					"rating": 3.4,
+					"thumbnail": "/photos/womens-bags-white-faux-leather-backpack.webp",
+					"category": "womens-bags"
+				},
+				{
+					"title": "Blue Women's Handbag",
+					"slug": "blue-womens-handbag-172",
+					"brand": "Fashionista",
+					"price": 49.99,
+					"discount": 18,
+					"finalPrice": 41.05,
+					"rating": 2.9,
+					"thumbnail": "/photos/womens-bags-blue-women-s-handbag.webp",
+					"category": "womens-bags"
+				},
+				{
+					"title": "Women Handbag Black",
+					"slug": "women-handbag-black-176",
+					"brand": "Elegance Collection",
+					"price": 59.99,
+					"discount": 12,
+					"finalPrice": 53.01,
+					"rating": 2.9,
+					"thumbnail": "/photos/womens-bags-women-handbag-black.webp",
+					"category": "womens-bags"
+				}
+			]
+		},
+		{
+			"slug": "womens-dresses",
+			"name": "Women's Dresses",
+			"count": 5,
+			"minPrice": 41.15,
+			"thumbnail": "/photos/womens-dresses-dress-pea.webp",
+			"picks": [
+				{
+					"title": "Dress Pea",
+					"slug": "dress-pea-180",
+					"brand": "",
+					"price": 49.99,
+					"discount": 18,
+					"finalPrice": 41.15,
+					"rating": 4.9,
+					"thumbnail": "/photos/womens-dresses-dress-pea.webp",
+					"category": "womens-dresses"
+				},
+				{
+					"title": "Corset With Black Skirt",
+					"slug": "corset-with-black-skirt-179",
+					"brand": "",
+					"price": 79.99,
+					"discount": 15,
+					"finalPrice": 67.94,
+					"rating": 4.5,
+					"thumbnail": "/photos/womens-dresses-corset-with-black-skirt.webp",
+					"category": "womens-dresses"
+				},
+				{
+					"title": "Marni Red & Black Suit",
+					"slug": "marni-red-black-suit-181",
+					"brand": "",
+					"price": 179.99,
+					"discount": 19,
+					"finalPrice": 145.76,
+					"rating": 4.5,
+					"thumbnail": "/photos/womens-dresses-marni-red---black-suit.webp",
+					"category": "womens-dresses"
+				},
+				{
+					"title": "Black Women's Gown",
+					"slug": "black-womens-gown-177",
+					"brand": "",
+					"price": 129.99,
+					"discount": 10,
+					"finalPrice": 116.37,
+					"rating": 3.6,
+					"thumbnail": "/photos/womens-dresses-black-women-s-gown.webp",
+					"category": "womens-dresses"
+				}
+			]
+		},
+		{
+			"slug": "womens-jewellery",
+			"name": "Women's Jewellery",
+			"count": 3,
+			"minPrice": 19.84,
+			"thumbnail": "/photos/womens-jewellery-tropical-earring.webp",
+			"picks": [
+				{
+					"title": "Tropical Earring",
+					"slug": "tropical-earring-184",
+					"brand": "",
+					"price": 19.99,
+					"discount": 1,
+					"finalPrice": 19.84,
+					"rating": 4.4,
+					"thumbnail": "/photos/womens-jewellery-tropical-earring.webp",
+					"category": "womens-jewellery"
+				},
+				{
+					"title": "Green Crystal Earring",
+					"slug": "green-crystal-earring-182",
+					"brand": "",
+					"price": 29.99,
+					"discount": 15,
+					"finalPrice": 25.42,
+					"rating": 4,
+					"thumbnail": "/photos/womens-jewellery-green-crystal-earring.webp",
+					"category": "womens-jewellery"
+				},
+				{
+					"title": "Green Oval Earring",
+					"slug": "green-oval-earring-183",
+					"brand": "",
+					"price": 24.99,
+					"discount": 15,
+					"finalPrice": 21.2,
+					"rating": 3.6,
+					"thumbnail": "/photos/womens-jewellery-green-oval-earring.webp",
+					"category": "womens-jewellery"
+				}
+			]
+		},
+		{
+			"slug": "womens-shoes",
+			"name": "Women's Shoes",
+			"count": 5,
+			"minPrice": 19.32,
+			"thumbnail": "/photos/womens-shoes-calvin-klein-heel-shoes.webp",
+			"picks": [
+				{
+					"title": "Calvin Klein Heel Shoes",
+					"slug": "calvin-klein-heel-shoes-186",
+					"brand": "Calvin Klein",
+					"price": 79.99,
+					"discount": 3,
+					"finalPrice": 77.44,
+					"rating": 4.9,
+					"thumbnail": "/photos/womens-shoes-calvin-klein-heel-shoes.webp",
+					"category": "womens-shoes"
+				},
+				{
+					"title": "Golden Shoes Woman",
+					"slug": "golden-shoes-woman-187",
+					"brand": "Fashion Diva",
+					"price": 49.99,
+					"discount": 14,
+					"finalPrice": 43.03,
+					"rating": 3.3,
+					"thumbnail": "/photos/womens-shoes-golden-shoes-woman.webp",
+					"category": "womens-shoes"
+				},
+				{
+					"title": "Red Shoes",
+					"slug": "red-shoes-189",
+					"brand": "Fashion Express",
+					"price": 34.99,
+					"discount": 18,
+					"finalPrice": 28.8,
+					"rating": 3.3,
+					"thumbnail": "/photos/womens-shoes-red-shoes.webp",
+					"category": "womens-shoes"
+				},
+				{
+					"title": "Pampi Shoes",
+					"slug": "pampi-shoes-188",
+					"brand": "Pampi",
+					"price": 29.99,
+					"discount": 14,
+					"finalPrice": 25.75,
+					"rating": 3.1,
+					"thumbnail": "/photos/womens-shoes-pampi-shoes.webp",
+					"category": "womens-shoes"
+				}
+			]
+		},
+		{
+			"slug": "womens-watches",
+			"name": "Women's Watches",
+			"count": 5,
+			"minPrice": 113.61,
+			"thumbnail": "/photos/womens-watches-watch-gold-for-women.webp",
+			"picks": [
+				{
+					"title": "Watch Gold for Women",
+					"slug": "watch-gold-for-women-193",
+					"brand": "Fashion Gold",
+					"price": 799.99,
+					"discount": 18,
+					"finalPrice": 653.27,
+					"rating": 4.2,
+					"thumbnail": "/photos/womens-watches-watch-gold-for-women.webp",
+					"category": "womens-watches"
+				},
+				{
+					"title": "Rolex Cellini Moonphase",
+					"slug": "rolex-cellini-moonphase-191",
+					"brand": "Rolex",
+					"price": 15999.99,
+					"discount": 4,
+					"finalPrice": 15342.39,
+					"rating": 3.8,
+					"thumbnail": "/photos/womens-watches-rolex-cellini-moonphase.webp",
+					"category": "womens-watches"
+				},
+				{
+					"title": "Women's Wrist Watch",
+					"slug": "womens-wrist-watch-194",
+					"brand": "Fashion Co.",
+					"price": 129.99,
+					"discount": 13,
+					"finalPrice": 113.61,
+					"rating": 3.5,
+					"thumbnail": "/photos/womens-watches-women-s-wrist-watch.webp",
+					"category": "womens-watches"
+				},
+				{
+					"title": "IWC Ingenieur Automatic Steel",
+					"slug": "iwc-ingenieur-automatic-steel-190",
+					"brand": "IWC",
+					"price": 4999.99,
+					"discount": 9,
+					"finalPrice": 4527.49,
+					"rating": 2.9,
+					"thumbnail": "/photos/womens-watches-iwc-ingenieur-automatic-steel.webp",
+					"category": "womens-watches"
+				}
+			]
+		}
+	],
+	"basket": [
+		{
+			"title": "Chanel Coco Noir Eau De",
+			"slug": "chanel-coco-noir-eau-de-7",
+			"brand": "Chanel",
+			"price": 129.99,
+			"discount": 17,
+			"finalPrice": 108.53,
+			"rating": 4.3,
+			"thumbnail": "/photos/fragrances-chanel-coco-noir-eau-de.webp",
+			"category": "fragrances"
+		},
+		{
+			"title": "Nike Baseball Cleats",
+			"slug": "nike-baseball-cleats-89",
+			"brand": "Nike",
+			"price": 79.99,
+			"discount": 18,
+			"finalPrice": 65.56,
+			"rating": 3.9,
+			"thumbnail": "/photos/mens-shoes-nike-baseball-cleats.webp",
+			"category": "mens-shoes"
+		},
+		{
+			"title": "Attitude Super Leaves Hand Soap",
+			"slug": "attitude-super-leaves-hand-soap-118",
+			"brand": "Attitude",
+			"price": 8.99,
+			"discount": 18,
+			"finalPrice": 7.33,
+			"rating": 3.2,
+			"thumbnail": "/photos/skin-care-attitude-super-leaves-hand-soap.webp",
+			"category": "skin-care"
+		},
+		{
+			"title": "Soft Drinks",
+			"slug": "soft-drinks-39",
+			"brand": "",
+			"price": 1.99,
+			"discount": 17,
+			"finalPrice": 1.64,
+			"rating": 4.8,
+			"thumbnail": "/photos/groceries-soft-drinks.webp",
+			"category": "groceries"
+		},
+		{
+			"title": "Kitchen Sieve",
+			"slug": "kitchen-sieve-63",
+			"brand": "",
+			"price": 7.99,
+			"discount": 19,
+			"finalPrice": 6.48,
+			"rating": 3.1,
+			"thumbnail": "/photos/kitchen-accessories-kitchen-sieve.webp",
+			"category": "kitchen-accessories"
+		},
+		{
+			"title": "Party Glasses",
+			"slug": "party-glasses-157",
+			"brand": "Fashion Fun",
+			"price": 19.99,
+			"discount": 11,
+			"finalPrice": 17.75,
+			"rating": 2.8,
+			"thumbnail": "/photos/sunglasses-party-glasses.webp",
+			"category": "sunglasses"
+		},
+		{
+			"title": "Blue Women's Handbag",
+			"slug": "blue-womens-handbag-172",
+			"brand": "Fashionista",
+			"price": 49.99,
+			"discount": 18,
+			"finalPrice": 41.05,
+			"rating": 2.9,
+			"thumbnail": "/photos/womens-bags-blue-women-s-handbag.webp",
+			"category": "womens-bags"
+		},
+		{
+			"title": "Selfie Lamp with iPhone",
+			"slug": "selfie-lamp-with-iphone-110",
+			"brand": "GadgetMaster",
+			"price": 14.99,
+			"discount": 19,
+			"finalPrice": 12.08,
+			"rating": 3.6,
+			"thumbnail": "/photos/mobile-accessories-selfie-lamp-with-iphone.webp",
+			"category": "mobile-accessories"
+		}
+	],
+	"showcase": [
+		{
+			"title": "Amazon Echo Plus",
+			"slug": "amazon-echo-plus-99",
+			"brand": "Amazon",
+			"price": 99.99,
+			"discount": 12,
+			"finalPrice": 87.92,
+			"rating": 5,
+			"thumbnail": "/photos/mobile-accessories-amazon-echo-plus.webp",
+			"category": "mobile-accessories"
+		},
+		{
+			"title": "Huawei Matebook X Pro",
+			"slug": "huawei-matebook-x-pro-80",
+			"brand": "Huawei",
+			"price": 1399.99,
+			"discount": 9,
+			"finalPrice": 1268.67,
+			"rating": 5,
+			"thumbnail": "/photos/laptops-huawei-matebook-x-pro.webp",
+			"category": "laptops"
+		},
+		{
+			"title": "Rolex Cellini Date Black Dial",
+			"slug": "rolex-cellini-date-black-dial-95",
+			"brand": "Rolex",
+			"price": 8999.99,
+			"discount": 9,
+			"finalPrice": 8200.79,
+			"rating": 5,
+			"thumbnail": "/photos/mens-watches-rolex-cellini-date-black-dial.webp",
+			"category": "mens-watches"
+		},
+		{
+			"title": "Water",
+			"slug": "water-42",
+			"brand": "",
+			"price": 0.99,
+			"discount": 15,
+			"finalPrice": 0.84,
+			"rating": 5,
+			"thumbnail": "/photos/groceries-water.webp",
+			"category": "groceries"
+		},
+		{
+			"title": "Mulberry",
+			"slug": "mulberry-33",
+			"brand": "",
+			"price": 4.99,
+			"discount": 13,
+			"finalPrice": 4.35,
+			"rating": 5,
+			"thumbnail": "/photos/groceries-mulberry.webp",
+			"category": "groceries"
+		},
+		{
+			"title": "Kiwi",
+			"slug": "kiwi-30",
+			"brand": "",
+			"price": 2.49,
+			"discount": 15,
+			"finalPrice": 2.11,
+			"rating": 4.9,
+			"thumbnail": "/photos/groceries-kiwi.webp",
+			"category": "groceries"
+		},
+		{
+			"title": "Lunch Box",
+			"slug": "lunch-box-65",
+			"brand": "",
+			"price": 12.99,
+			"discount": 10,
+			"finalPrice": 11.65,
+			"rating": 4.9,
+			"thumbnail": "/photos/kitchen-accessories-lunch-box.webp",
+			"category": "kitchen-accessories"
+		},
+		{
+			"title": "Heshe Women's Leather Bag",
+			"slug": "heshe-womens-leather-bag-173",
+			"brand": "Heshe",
+			"price": 129.99,
+			"discount": 4,
+			"finalPrice": 124.96,
+			"rating": 4.9,
+			"thumbnail": "/photos/womens-bags-heshe-women-s-leather-bag.webp",
+			"category": "womens-bags"
+		},
+		{
+			"title": "Calvin Klein Heel Shoes",
+			"slug": "calvin-klein-heel-shoes-186",
+			"brand": "Calvin Klein",
+			"price": 79.99,
+			"discount": 3,
+			"finalPrice": 77.44,
+			"rating": 4.9,
+			"thumbnail": "/photos/womens-shoes-calvin-klein-heel-shoes.webp",
+			"category": "womens-shoes"
+		},
+		{
+			"title": "Generic Motorcycle",
+			"slug": "generic-motorcycle-113",
+			"brand": "Generic Motors",
+			"price": 3999.99,
+			"discount": 12,
+			"finalPrice": 3515.99,
+			"rating": 4.9,
+			"thumbnail": "/photos/motorcycle-generic-motorcycle.webp",
+			"category": "motorcycle"
+		},
+		{
+			"title": "American Football",
+			"slug": "american-football-137",
+			"brand": "",
+			"price": 19.99,
+			"discount": 5,
+			"finalPrice": 19,
+			"rating": 4.9,
+			"thumbnail": "/photos/sports-accessories-american-football.webp",
+			"category": "sports-accessories"
+		},
+		{
+			"title": "Puma Future Rider Trainers",
+			"slug": "puma-future-rider-trainers-90",
+			"brand": "Puma",
+			"price": 89.99,
+			"discount": 4,
+			"finalPrice": 86.21,
+			"rating": 4.9,
+			"thumbnail": "/photos/mens-shoes-puma-future-rider-trainers.webp",
+			"category": "mens-shoes"
+		}
+	],
+	"deals": [
+		{
+			"title": "Tennis Racket",
+			"slug": "tennis-racket-152",
+			"brand": "",
+			"price": 49.99,
+			"discount": 20,
+			"finalPrice": 40.19,
+			"rating": 4,
+			"thumbnail": "/photos/sports-accessories-tennis-racket.webp",
+			"category": "sports-accessories"
+		},
+		{
+			"title": "iPhone X",
+			"slug": "iphone-x-124",
+			"brand": "Apple",
+			"price": 899.99,
+			"discount": 20,
+			"finalPrice": 723.68,
+			"rating": 2.5,
+			"thumbnail": "/photos/smartphones-iphone-x.webp",
+			"category": "smartphones"
+		},
+		{
+			"title": "Samsung Galaxy S7",
+			"slug": "samsung-galaxy-s7-131",
+			"brand": "Samsung",
+			"price": 299.99,
+			"discount": 20,
+			"finalPrice": 241.34,
+			"rating": 3.3,
+			"thumbnail": "/photos/smartphones-samsung-galaxy-s7.webp",
+			"category": "smartphones"
+		},
+		{
+			"title": "Metal Baseball Bat",
+			"slug": "metal-baseball-bat-150",
+			"brand": "",
+			"price": 29.99,
+			"discount": 20,
+			"finalPrice": 24.14,
+			"rating": 4.7,
+			"thumbnail": "/photos/sports-accessories-metal-baseball-bat.webp",
+			"category": "sports-accessories"
+		},
+		{
+			"title": "Man Plaid Shirt",
+			"slug": "man-plaid-shirt-85",
+			"brand": "Classic Wear",
+			"price": 34.99,
+			"discount": 20,
+			"finalPrice": 28.17,
+			"rating": 3.5,
+			"thumbnail": "/photos/mens-shirts-man-plaid-shirt.webp",
+			"category": "mens-shirts"
+		},
+		{
+			"title": "Samsung Galaxy S8",
+			"slug": "samsung-galaxy-s8-132",
+			"brand": "Samsung",
+			"price": 499.99,
+			"discount": 19,
+			"finalPrice": 402.74,
+			"rating": 4.4,
+			"thumbnail": "/photos/smartphones-samsung-galaxy-s8.webp",
+			"category": "smartphones"
+		},
+		{
+			"title": "Selfie Lamp with iPhone",
+			"slug": "selfie-lamp-with-iphone-110",
+			"brand": "GadgetMaster",
+			"price": 14.99,
+			"discount": 19,
+			"finalPrice": 12.08,
+			"rating": 3.6,
+			"thumbnail": "/photos/mobile-accessories-selfie-lamp-with-iphone.webp",
+			"category": "mobile-accessories"
+		},
+		{
+			"title": "Girl Summer Dress",
+			"slug": "girl-summer-dress-163",
+			"brand": "",
+			"price": 19.99,
+			"discount": 19,
+			"finalPrice": 16.15,
+			"rating": 4.8,
+			"thumbnail": "/photos/tops-girl-summer-dress.webp",
+			"category": "tops"
+		},
+		{
+			"title": "Selfie Stick Monopod",
+			"slug": "selfie-stick-monopod-111",
+			"brand": "SnapTech",
+			"price": 12.99,
+			"discount": 19,
+			"finalPrice": 10.51,
+			"rating": 3.9,
+			"thumbnail": "/photos/mobile-accessories-selfie-stick-monopod.webp",
+			"category": "mobile-accessories"
+		},
+		{
+			"title": "Bedside Table African Cherry",
+			"slug": "bedside-table-african-cherry-13",
+			"brand": "Furniture Co.",
+			"price": 299.99,
+			"discount": 19,
+			"finalPrice": 242.72,
+			"rating": 2.9,
+			"thumbnail": "/photos/furniture-bedside-table-african-cherry.webp",
+			"category": "furniture"
+		},
+		{
+			"title": "Marni Red & Black Suit",
+			"slug": "marni-red-black-suit-181",
+			"brand": "",
+			"price": 179.99,
+			"discount": 19,
+			"finalPrice": 145.76,
+			"rating": 4.5,
+			"thumbnail": "/photos/womens-dresses-marni-red---black-suit.webp",
+			"category": "womens-dresses"
+		},
+		{
+			"title": "Kitchen Sieve",
+			"slug": "kitchen-sieve-63",
+			"brand": "",
+			"price": 7.99,
+			"discount": 19,
+			"finalPrice": 6.48,
+			"rating": 3.1,
+			"thumbnail": "/photos/kitchen-accessories-kitchen-sieve.webp",
+			"category": "kitchen-accessories"
+		}
+	]
+}
